@@ -9,7 +9,7 @@
   <h3>{{ app.name }}</h3>
   <p><span class="lang-it">{{ app.tagline_it }}</span><span class="lang-en">{{ app.tagline_en }}</span></p>
   <div class="app-foot">
-    <div class="chips">{% for c in app.chips %}<span class="chip">{{ c }}</span>{% endfor %}</div>
-    <span class="open-link">{% include t.html key="open" %}{% include icon.html name="ext" %}</span>
+    <div class="chips">{% if app.status == "in-development" %}<span class="chip">{% include t.html key="app_in_development" %}</span>{% endif %}{% for c in app.chips %}<span class="chip">{{ c }}</span>{% endfor %}</div>
+    <span class="open-link">{% if app.repository %}{% include t.html key="app_repository" %}{% else %}{% include t.html key="open" %}{% endif %}{% include icon.html name="ext" %}</span>
   </div>
 </a>
