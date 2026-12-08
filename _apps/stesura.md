@@ -5,6 +5,7 @@ tagline_en: "A native GNOME word processor for authors, designed to make writing
 link: "https://github.com/paolo-santucci/stesura"
 repository: true
 status: in-development
+icon: /assets/stesura-icon.svg
 color: purple
 chips: [Linux, GNOME]
 ---
