@@ -4,7 +4,7 @@ tagline_it: "Un elaboratore di testi nativo per GNOME, pensato per chi scrive li
 tagline_en: "A native GNOME word processor for authors, designed to make writing a book feel as natural as writing on paper."
 link: "https://stesura.paolosantucci.com"
 repository: false
-status: in-beta
+status: beta
 icon: /assets/stesura-icon.svg
 color: purple
 chips: [Linux, GNOME]
