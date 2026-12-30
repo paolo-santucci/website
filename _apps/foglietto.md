@@ -4,7 +4,7 @@ tagline_it: "Un taccuino temporaneo per scrivere, copiare e condividere appunti 
 tagline_en: "A temporary notepad for quickly writing, copying and sharing notes. Everything stays on your device."
 link: "https://github.com/paolo-santucci/foglietto"
 repository: true
-status: in-development
+status: beta
 icon: /assets/foglietto-icon.png
 color: blue
 chips: [iOS, Android]
